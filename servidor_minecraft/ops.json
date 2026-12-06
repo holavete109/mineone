@@ -1,0 +1,14 @@
+[
+  {
+    "uuid": "f4414483-9c37-38a9-90c5-2f76656aab75",
+    "name": "loupower",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "cf6a6f9a-b8d4-33c8-a6df-73215e30a4b8",
+    "name": "LouPower",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]

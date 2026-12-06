@@ -1,0 +1,11 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Rain Be Gone Ritual -> Config",
+	"Enable Rain Be Gone Ritual": {
+		"//": "Whether Rain Be Gone Ritual is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"rainFadesOutAfterRitual": {
+		"//": "Whether the rain fades out after the ritual instead of stopping at once.",
+		"value": true
+	}
+}

@@ -1,0 +1,550 @@
+[06Dec2026 00:27:42.079] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeserver, --fml.forgeVersion, 47.3.3, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, nogui]
+[06Dec2026 00:27:42.082] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.21.1 by Ubuntu; OS Linux arch amd64 version 6.8.0-1070-azure
+[06Dec2026 00:27:45.519] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgeserver
+[06Dec2026 00:27:45.676] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/workspaces/mineone/servidor_minecraft/libraries/org/spongepowered/mixin/0.8.5/mixin-0.8.5.jar%2365!/ Service=ModLauncher Env=SERVER
+[06Dec2026 00:27:46.093] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/mineone/servidor_minecraft/libraries/net/minecraftforge/fmlcore/1.20.1-47.3.3/fmlcore-1.20.1-47.3.3.jar is missing mods.toml file
+[06Dec2026 00:27:46.096] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/mineone/servidor_minecraft/libraries/net/minecraftforge/javafmllanguage/1.20.1-47.3.3/javafmllanguage-1.20.1-47.3.3.jar is missing mods.toml file
+[06Dec2026 00:27:46.097] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/mineone/servidor_minecraft/libraries/net/minecraftforge/lowcodelanguage/1.20.1-47.3.3/lowcodelanguage-1.20.1-47.3.3.jar is missing mods.toml file
+[06Dec2026 00:27:46.098] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file /workspaces/mineone/servidor_minecraft/libraries/net/minecraftforge/mclanguage/1.20.1-47.3.3/mclanguage-1.20.1-47.3.3.jar is missing mods.toml file
+[06Dec2026 00:27:46.671] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 12 dependencies adding them to mods collection
+[06Dec2026 00:27:49.556] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[06Dec2026 00:27:49.843] [main/INFO] [mixin/]: Successfully loaded Mixin Connector [org.tlauncher.MixinConnector]
+[06Dec2026 00:27:49.845] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeserver' with arguments [nogui]
+[06Dec2026 00:27:50.017] [main/WARN] [mixin/]: Reference map 'coroutil.refmap.json' for coroutil.mixins.json could not be read. If this is a development environment you can ignore this message
+[06Dec2026 00:27:50.090] [main/WARN] [mixin/]: Reference map 'cristellib-forge-refmap.json' for cristellib.mixins.json could not be read. If this is a development environment you can ignore this message
+[06Dec2026 00:27:51.357] [main/WARN] [mixin/]: Error loading class: com/simibubi/create/content/equipment/armor/BacktankBlockEntity (java.lang.ClassNotFoundException: com.simibubi.create.content.equipment.armor.BacktankBlockEntity)
+[06Dec2026 00:27:51.358] [main/WARN] [mixin/]: @Mixin target com.simibubi.create.content.equipment.armor.BacktankBlockEntity was not found jadeaddons.mixins.json:create.BacktankBlockEntityAccess
+[06Dec2026 00:27:51.359] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/gui/screens/inventory/AnvilScreen (java.lang.ClassNotFoundException: net.minecraft.client.gui.screens.inventory.AnvilScreen)
+[06Dec2026 00:27:51.360] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.gui.screens.inventory.AnvilScreen was not found ante.mixins.json:AnvilScreenMixin
+[06Dec2026 00:27:51.380] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/player/AbstractClientPlayer for invalid dist DEDICATED_SERVER
+[06Dec2026 00:27:51.381] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/player/AbstractClientPlayer (java.lang.RuntimeException: Attempted to load class net/minecraft/client/player/AbstractClientPlayer for invalid dist DEDICATED_SERVER)
+[06Dec2026 00:27:51.381] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.player.AbstractClientPlayer was not found tlskincape-mixins.json:MixinAbstractPlayer
+[06Dec2026 00:27:51.383] [main/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/gui/screens/TitleScreen for invalid dist DEDICATED_SERVER
+[06Dec2026 00:27:51.383] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/gui/screens/TitleScreen (java.lang.RuntimeException: Attempted to load class net/minecraft/client/gui/screens/TitleScreen for invalid dist DEDICATED_SERVER)
+[06Dec2026 00:27:51.384] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.gui.screens.TitleScreen was not found tlskincape-mixins.json:MixinMainMenu
+[06Dec2026 00:27:51.385] [main/WARN] [mixin/]: Error loading class: net/minecraft/client/model/PlayerModel (java.lang.ClassNotFoundException: net.minecraft.client.model.PlayerModel)
+[06Dec2026 00:27:51.385] [main/WARN] [mixin/]: @Mixin target net.minecraft.client.model.PlayerModel was not found tlskincape-mixins.json:MixinPlayerModel
+[06Dec2026 00:27:51.622] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[06Dec2026 00:27:57.962] [modloading-worker-0/INFO] [de.nekeras.borderless.BorderlessWindow/]: Creating mod instance
+[06Dec2026 00:27:57.963] [modloading-worker-0/INFO] [de.nekeras.borderless.BorderlessWindow/]: Enable server compatibility
+[06Dec2026 00:27:57.963] [modloading-worker-0/INFO] [de.nekeras.borderless.BorderlessWindow/]: Register client configuration
+[06Dec2026 00:27:58.141] [modloading-worker-0/INFO] [com.jtorleonstudios.libraryferret.LibraryFerret/]: Initialize mod Library Ferret
+[06Dec2026 00:27:58.160] [modloading-worker-0/INFO] [com.jtorleonstudios.libraryferret.LibraryFerret/]: Initialized mod Library Ferret
+[06Dec2026 00:27:58.186] [modloading-worker-0/INFO] [Collective/]: JSON file 'area_names.json' generation requested by mod 'areas'.
+[06Dec2026 00:27:58.202] [modloading-worker-0/WARN] [fallingleaves/]: Falling Leaves is a client only mod and should be removed from the mods list
+[06Dec2026 00:27:58.315] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:pufferfish_bucket is now minecraft:bucket.
+[06Dec2026 00:27:58.315] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:salmon_bucket is now minecraft:bucket.
+[06Dec2026 00:27:58.315] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:cod_bucket is now minecraft:bucket.
+[06Dec2026 00:27:58.318] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:tropical_fish_bucket is now minecraft:bucket.
+[06Dec2026 00:27:58.318] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:axolotl_bucket is now minecraft:bucket.
+[06Dec2026 00:27:58.319] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:powder_snow_bucket is now minecraft:bucket.
+[06Dec2026 00:27:58.319] [modloading-worker-0/INFO] [Bookshelf/]: Fixing MC-151457. Crafting remainder for minecraft:tadpole_bucket is now minecraft:bucket.
+[06Dec2026 00:27:58.485] [modloading-worker-0/INFO] [coroutil/]: forge loader environment detected
+[06Dec2026 00:27:58.505] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.3.3, for MC 1.20.1 with MCP 20230612.114412
+[06Dec2026 00:27:58.505] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.3.3 Initialized
+[06Dec2026 00:27:58.834] [modloading-worker-0/INFO] [Collective/]: Loading Collective version 8.88.
+[06Dec2026 00:27:59.060] [modloading-worker-0/INFO] [com.cupboard.Cupboard/]: Loaded config for: cupboard.json
+[06Dec2026 00:27:59.076] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id architectury:sync_ids
+[06Dec2026 00:27:59.078] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id findme:default/93a3df5fb37f371cb25c481f6e5b9323
+[06Dec2026 00:27:59.080] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id findme:default/b71e26ec071d32928d9fb5d2c3ec8a7a
+[06Dec2026 00:27:59.084] [modloading-worker-0/INFO] [dev.architectury.networking.forge.NetworkManagerImpl/]: Registering C2S receiver with id findme:default/1f516f929b313631ad555a7b42b1d39c
+[06Dec2026 00:27:59.912] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Configuration file /workspaces/mineone/servidor_minecraft/config/journeywaystones-common.toml is not correct. Correcting
+[06Dec2026 00:27:59.913] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key map_teleport was corrected from null to its default, SimpleCommentedConfig:{}. 
+[06Dec2026 00:27:59.914] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key map_teleport.requireWarpstone was corrected from null to its default, false. 
+[06Dec2026 00:27:59.914] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key map_teleport.ignoreAllCooldowns was corrected from null to its default, false. 
+[06Dec2026 00:27:59.914] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key cool_travel was corrected from null to its default, SimpleCommentedConfig:{}. 
+[06Dec2026 00:27:59.914] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key cool_travel.coolTravel was corrected from null to its default, false. 
+[06Dec2026 00:27:59.914] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key cool_travel.coolTravelOverworldOnly was corrected from null to its default, false. 
+[06Dec2026 00:27:59.915] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key cool_travel.coolTravelFacing was corrected from null to its default, NORTH. 
+[06Dec2026 00:27:59.915] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key cool_travel.coolTravelAscentSeconds was corrected from null to its default, 1. 
+[06Dec2026 00:27:59.915] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key cool_travel.coolTravelMoveSeconds was corrected from null to its default, 1. 
+[06Dec2026 00:27:59.915] [main/WARN] [net.minecraftforge.common.ForgeConfigSpec/CORE]: Incorrect key cool_travel.coolTravelDescentSeconds was corrected from null to its default, 1. 
+[06Dec2026 00:27:59.988] [modloading-worker-0/INFO] [com.logprot.Logprot/]: Shields up!
+[06Dec2026 00:28:00.185] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [cyclopscore] Starting version check at https://raw.githubusercontent.com/CyclopsMC/Versions/master/forge_update/cyclops-core.json
+[06Dec2026 00:28:00.345] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [cyclopscore] Found status: UP_TO_DATE Current: 1.22.5 Target: null
+[06Dec2026 00:28:00.346] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [everlastingabilities] Starting version check at https://raw.githubusercontent.com/CyclopsMC/Versions/master/forge_update/everlastingabilities.json
+[06Dec2026 00:28:00.361] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.blay09.mods.waystones.compat.JadeIntegration
+[06Dec2026 00:28:00.369] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at net.blay09.mods.balm.forge.compat.hudinfo.ForgeJadeModCompat
+[06Dec2026 00:28:00.370] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.vanilla.VanillaPlugin
+[06Dec2026 00:28:00.383] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.universal.UniversalPlugin
+[06Dec2026 00:28:00.393] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.core.CorePlugin
+[06Dec2026 00:28:00.397] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at de.maxhenkel.gravestone.integration.waila.PluginGraveStone
+[06Dec2026 00:28:00.399] [modloading-worker-0/INFO] [Jade/]: Start loading plugin at snownee.jade.addon.JadeAddonsBase
+[06Dec2026 00:28:00.444] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [everlastingabilities] Found status: UP_TO_DATE Current: 2.3.1 Target: null
+[06Dec2026 00:28:00.444] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [clumps] Starting version check at https://updates.blamejared.com/get?n=clumps&gv=1.20.1
+[06Dec2026 00:28:00.985] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [clumps] Found status: BETA Current: 12.0.0.4 Target: 12.0.0.4
+[06Dec2026 00:28:00.985] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [journeymap] Starting version check at https://forge.curseupdate.com/32274/journeymap
+[06Dec2026 00:28:01.105] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [journeymap] Found status: UP_TO_DATE Current: 1.20.1-6.0.8 Target: null
+[06Dec2026 00:28:01.105] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [bookshelf] Starting version check at https://updates.blamejared.com/get?n=bookshelf&gv=1.20.1
+[06Dec2026 00:28:01.250] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [bookshelf] Found status: BETA Current: 20.2.15 Target: 20.2.15
+[06Dec2026 00:28:01.250] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[06Dec2026 00:28:01.432] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: OUTDATED Current: 47.3.3 Target: 47.4.28
+[06Dec2026 00:28:01.432] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [enchdesc] Starting version check at https://updates.blamejared.com/get?n=enchdesc&gv=1.20.1
+[06Dec2026 00:28:01.577] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [enchdesc] Found status: BETA Current: 17.1.21 Target: 17.1.21
+[06Dec2026 00:28:01.577] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [highlighter] Starting version check at https://mc-update-check.anthonyhilyard.com/521590
+[06Dec2026 00:28:02.319] [main/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[06Dec2026 00:28:02.957] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/workspaces/mineone/servidor_minecraft/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23239!/assets/.mcassetsroot' uses unexpected schema
+[06Dec2026 00:28:02.957] [main/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/workspaces/mineone/servidor_minecraft/libraries/net/minecraft/server/1.20.1-20230612.114412/server-1.20.1-20230612.114412-srg.jar%23239!/data/.mcassetsroot' uses unexpected schema
+[06Dec2026 00:28:03.043] [main/ERROR] [net.minecraft.server.packs.AbstractPackResources/]: Couldn't load pack metadata
+com.google.gson.JsonSyntaxException: Missing pack_format, expected to find a Int
+	at net.minecraft.util.GsonHelper.m_13927_(GsonHelper.java:277) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.packs.metadata.pack.PackMetadataSectionSerializer.m_6322_(PackMetadataSectionSerializer.java:15) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.packs.metadata.pack.PackMetadataSectionSerializer.m_6322_(PackMetadataSectionSerializer.java:9) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.packs.AbstractPackResources.m_10214_(AbstractPackResources.java:52) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.packs.AbstractPackResources.m_5550_(AbstractPackResources.java:33) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.packs.repository.Pack.m_246334_(Pack.java:60) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.packs.repository.Pack.m_245429_(Pack.java:35) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.packs.repository.FolderRepositorySource.m_244897_(FolderRepositorySource.java:51) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.packs.repository.FolderRepositorySource.m_247293_(FolderRepositorySource.java:66) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.packs.repository.FolderRepositorySource.m_7686_(FolderRepositorySource.java:47) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.packs.repository.PackRepository.m_10526_(PackRepository.java:39) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.packs.repository.PackRepository.m_10506_(PackRepository.java:31) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.MinecraftServer.m_246048_(MinecraftServer.java:1353) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.WorldLoader$PackConfig.m_214399_(WorldLoader.java:74) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.WorldLoader.m_214362_(WorldLoader.java:28) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.Main.lambda$main$2(Main.java:167) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.Util.m_214652_(Util.java:777) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.Util.m_214679_(Util.java:772) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at net.minecraft.server.Main.main(Main.java:166) ~[server-1.20.1-20230612.114412-srg.jar%23239!/:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.runTarget(CommonLaunchHandler.java:111) ~[fmlloader-1.20.1-47.3.3.jar%2369!/:?]
+	at net.minecraftforge.fml.loading.targets.CommonLaunchHandler.serverService(CommonLaunchHandler.java:103) ~[fmlloader-1.20.1-47.3.3.jar%2369!/:?]
+	at net.minecraftforge.fml.loading.targets.CommonServerLaunchHandler.lambda$makeService$0(CommonServerLaunchHandler.java:27) ~[fmlloader-1.20.1-47.3.3.jar%2369!/:?]
+	at cpw.mods.modlauncher.LaunchServiceHandlerDecorator.launch(LaunchServiceHandlerDecorator.java:30) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:53) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.LaunchServiceHandler.launch(LaunchServiceHandler.java:71) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.Launcher.run(Launcher.java:108) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.Launcher.main(Launcher.java:78) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:26) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.modlauncher.BootstrapLaunchConsumer.accept(BootstrapLaunchConsumer.java:23) ~[modlauncher-10.0.9.jar%2355!/:?]
+	at cpw.mods.bootstraplauncher.BootstrapLauncher.main(BootstrapLauncher.java:141) ~[bootstraplauncher-1.1.2.jar:?]
+[06Dec2026 00:28:03.046] [main/WARN] [net.minecraft.server.packs.repository.Pack/]: Missing metadata in pack file/HealingBed 26.3.zip
+[06Dec2026 00:28:03.485] [main/INFO] [bettervillage/]: StructureSet modified for minecraft:village : Now using custom village configuration (can be disabled in the better villages config: boolean.villages.enabled_custom_config).
+[06Dec2026 00:28:06.437] [main/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 9 recipes
+[06Dec2026 00:28:06.534] [main/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 1457 advancements
+[06Dec2026 00:28:06.560] [main/INFO] [top.theillusivec4.curios.Curios/]: Loaded 10 curio slots
+[06Dec2026 00:28:06.580] [main/INFO] [top.theillusivec4.curios.Curios/]: Loaded 1 curio entities
+[06Dec2026 00:28:06.605] [main/WARN] [net.minecraftforge.registries.NamespacedWrapper/]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:block] are present in data pack: wasd.lib:nonsolid
+[06Dec2026 00:28:07.213] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting minecraft server version 1.20.1
+[06Dec2026 00:28:07.214] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Loading properties
+[06Dec2026 00:28:07.214] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Default game type: SURVIVAL
+[06Dec2026 00:28:07.214] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[06Dec2026 00:28:07.404] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Starting Minecraft server on *:25565
+[06Dec2026 00:28:07.433] [Server thread/INFO] [net.minecraft.server.network.ServerConnectionListener/]: Using epoll channel type
+[06Dec2026 00:28:07.587] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[06Dec2026 00:28:07.588] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: The server will make no attempt to authenticate usernames. Beware.
+[06Dec2026 00:28:07.588] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[06Dec2026 00:28:07.588] [Server thread/WARN] [net.minecraft.server.dedicated.DedicatedServer/]: To change this, set "online-mode" to "true" in the server.properties file.
+[06Dec2026 00:28:07.605] [Server thread/INFO] [journeymap/]: Loading JourneyMap Forge Configs
+[06Dec2026 00:28:07.751] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Preparing level "world"
+[06Dec2026 00:28:11.150] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[06Dec2026 00:28:16.583] [Forge Version Check/WARN] [net.minecraftforge.fml.VersionChecker/]: Failed to process update information
+java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+	at jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:894) ~[java.net.http:?]
+	at jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:?]
+	at net.minecraftforge.fml.VersionChecker$1.openUrlString(VersionChecker.java:139) ~[fmlcore-1.20.1-47.3.3.jar%23240!/:?]
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:177) ~[fmlcore-1.20.1-47.3.3.jar%23240!/:?]
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:114) ~[fmlcore-1.20.1-47.3.3.jar%23240!/:?]
+Caused by: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+	at jdk.internal.net.http.ResponseTimerEvent.handle(ResponseTimerEvent.java:68) ~[java.net.http:?]
+	at jdk.internal.net.http.HttpClientImpl.purgeTimeoutsAndReturnNextDeadline(HttpClientImpl.java:1693) ~[java.net.http:?]
+	at jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1311) ~[java.net.http:?]
+Caused by: java.net.ConnectException: HTTP connect timed out
+	at jdk.internal.net.http.ResponseTimerEvent.handle(ResponseTimerEvent.java:69) ~[java.net.http:?]
+	at jdk.internal.net.http.HttpClientImpl.purgeTimeoutsAndReturnNextDeadline(HttpClientImpl.java:1693) ~[java.net.http:?]
+	at jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1311) ~[java.net.http:?]
+[06Dec2026 00:28:16.584] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [iceberg] Starting version check at https://mc-update-check.anthonyhilyard.com/520110
+[06Dec2026 00:28:17.148] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.166] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.167] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.169] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.170] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.171] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.172] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.173] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.174] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.175] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.176] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.177] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.179] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:17.660] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:19.725] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:19.736] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:19.754] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:19.773] [Worker-Main-3/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:20.150] [Worker-Main-1/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 0%
+[06Dec2026 00:28:20.653] [Worker-Main-2/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Preparing spawn area: 68%
+[06Dec2026 00:28:20.890] [Server thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 9740 ms
+[06Dec2026 00:28:20.891] [Server thread/INFO] [net.minecraft.server.dedicated.DedicatedServer/]: Done (13.288s)! For help, type "help"
+[06Dec2026 00:28:20.979] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[06Dec2026 00:28:20.980] [Server thread/INFO] [net.petemc.daycount.DayCount/]: client side mod, ignoring server side
+[06Dec2026 00:28:20.983] [Server thread/INFO] [journeymap/]: Loaded null for service interface journeymap.api.services.WebMapService
+[06Dec2026 00:28:20.985] [Server thread/INFO] [journeymap/]: Loaded journeymap.common.helpers.ForgeClientHooks@492c2123 for service interface journeymap.api.services.ClientPlatformService
+[06Dec2026 00:28:20.987] [Server thread/INFO] [journeymap/]: Loaded journeymap.common.helpers.ForgeHooks@685ac5d0 for service interface journeymap.api.services.CommonPlatformService
+[06Dec2026 00:28:21.000] [Server thread/ERROR] [net.minecraftforge.fml.loading.RuntimeDistCleaner/DISTXFORM]: Attempted to load class net/minecraft/client/player/LocalPlayer for invalid dist DEDICATED_SERVER
+[06Dec2026 00:28:21.000] [Server thread/WARN] [journeymap/]: Failed to load JM plugin candidate dev.journeywaystones.JourneyMapWaystonesPlugin: Attempted to load class net/minecraft/client/player/LocalPlayer for invalid dist DEDICATED_SERVER
+[06Dec2026 00:28:21.003] [Server thread/INFO] [journeymap/]: Found @JourneyMapPlugin: journeymap.api.plugins.LoadedChunkOverlayPlugin
+[06Dec2026 00:28:21.005] [Server thread/INFO] [cyclopscore/]: Loading infobook /data/cyclopscore/info/test.xml
+[06Dec2026 00:28:21.030] [Server thread/INFO] [journeymap/]: Initialized IJourneyMapPlugin as:journeymap.api.plugins.LoadedChunkOverlayPlugin: for:journeymap_chunk_overlay
+[06Dec2026 00:28:21.067] [Server thread/INFO] [com.cupboard.Cupboard/]: Loaded config for: logprot.json
+[06Dec2026 00:28:31.586] [Forge Version Check/WARN] [net.minecraftforge.fml.VersionChecker/]: Failed to process update information
+java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+	at jdk.internal.net.http.HttpClientImpl.send(HttpClientImpl.java:894) ~[java.net.http:?]
+	at jdk.internal.net.http.HttpClientFacade.send(HttpClientFacade.java:133) ~[java.net.http:?]
+	at net.minecraftforge.fml.VersionChecker$1.openUrlString(VersionChecker.java:139) ~[fmlcore-1.20.1-47.3.3.jar%23240!/:?]
+	at net.minecraftforge.fml.VersionChecker$1.process(VersionChecker.java:177) ~[fmlcore-1.20.1-47.3.3.jar%23240!/:?]
+	at java.lang.Iterable.forEach(Iterable.java:75) ~[?:?]
+	at net.minecraftforge.fml.VersionChecker$1.run(VersionChecker.java:114) ~[fmlcore-1.20.1-47.3.3.jar%23240!/:?]
+Caused by: java.net.http.HttpConnectTimeoutException: HTTP connect timed out
+	at jdk.internal.net.http.ResponseTimerEvent.handle(ResponseTimerEvent.java:68) ~[java.net.http:?]
+	at jdk.internal.net.http.HttpClientImpl.purgeTimeoutsAndReturnNextDeadline(HttpClientImpl.java:1693) ~[java.net.http:?]
+	at jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1311) ~[java.net.http:?]
+Caused by: java.net.ConnectException: HTTP connect timed out
+	at jdk.internal.net.http.ResponseTimerEvent.handle(ResponseTimerEvent.java:69) ~[java.net.http:?]
+	at jdk.internal.net.http.HttpClientImpl.purgeTimeoutsAndReturnNextDeadline(HttpClientImpl.java:1693) ~[java.net.http:?]
+	at jdk.internal.net.http.HttpClientImpl$SelectorManager.run(HttpClientImpl.java:1311) ~[java.net.http:?]
+[06Dec2026 00:28:31.587] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [gravestone] Starting version check at https://update.maxhenkel.de/forge/gravestone
+[06Dec2026 00:28:32.336] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [gravestone] Found status: AHEAD Current: 1.20.1-1.0.35 Target: null
+[06Dec2026 00:28:32.336] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [searchables] Starting version check at https://updates.blamejared.com/get?n=searchables&gv=1.20.1
+[06Dec2026 00:28:32.492] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [searchables] Found status: BETA Current: 1.0.3 Target: 1.0.3
+[06Dec2026 00:28:32.492] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [inventoryhud] Starting version check at https://raw.githubusercontent.com/DmitryLovin/pluginUpdate/master/invupdate.json
+[06Dec2026 00:28:32.564] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [inventoryhud] Found status: UP_TO_DATE Current: 3.4.26 Target: null
+[06Dec2026 00:28:32.564] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [nebs] Starting version check at https://infernalstudios.org/api/mods/nekosenchantedbooks/forge
+[06Dec2026 00:28:32.682] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [nebs] Found status: AHEAD Current: 2.0.3 Target: null
+[06Dec2026 00:28:36.494] [Netty Epoll Server IO #4/ERROR] [net.minecraftforge.network.NetworkRegistry/NETREGISTRY]: Channels [journeywaystones:main] rejected their client side version number
+[06Dec2026 00:28:36.494] [Netty Epoll Server IO #4/ERROR] [net.minecraftforge.network.HandshakeHandler/FMLHANDSHAKE]: Terminating connection with client, mismatched mod list
+[06Dec2026 00:28:36.535] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@8f611fe[id=<null>,name=LouPower,properties={},legacy=false] (/127.107.188.208:35631) lost connection: Connection closed - mismatched mod channel list
+[06Dec2026 00:28:37.173] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Vipeerx[/127.73.35.0:33479] logged in with entity id 87 at (-1529.7957661547944, 95.0, -1160.3189276555497)
+[06Dec2026 00:28:37.216] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Vipeerx joined the game
+[06Dec2026 00:28:37.317] [Server thread/INFO] [Jade/]: Syncing config to Vipeerx (2e61083d-9751-3aa2-bca3-4b24e957080f)
+[06Dec2026 00:28:38.453] [Server thread/INFO] [journeymap/]: JourneyMap client version for Vipeerx: 6.0.8 (server version: 6.0.8)
+[06Dec2026 00:29:44.503] [Netty Epoll Server IO #6/ERROR] [net.minecraftforge.network.NetworkRegistry/NETREGISTRY]: Channels [journeywaystones:main] rejected their client side version number
+[06Dec2026 00:29:44.504] [Netty Epoll Server IO #6/ERROR] [net.minecraftforge.network.HandshakeHandler/FMLHANDSHAKE]: Terminating connection with client, mismatched mod list
+[06Dec2026 00:29:44.543] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@6be13622[id=<null>,name=Freesii,properties={},legacy=false] (/127.164.134.165:45829) lost connection: Connection closed - mismatched mod channel list
+[06Dec2026 00:31:37.126] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Freesii[/127.164.134.165:56709] logged in with entity id 726 at (-1362.5, 70.0, -85.5)
+[06Dec2026 00:31:37.132] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Freesii joined the game
+[06Dec2026 00:31:37.145] [Server thread/INFO] [Jade/]: Syncing config to Freesii (3c2f502b-0aea-398b-9a83-9e519ae06e91)
+[06Dec2026 00:31:39.059] [Server thread/INFO] [journeymap/]: JourneyMap client version for Freesii: 6.0.8 (server version: 6.0.8)
+[06Dec2026 00:32:49.675] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> zzzzzzzzz
+[06Dec2026 00:32:50.891] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> zzzzzzz
+[06Dec2026 00:32:51.241] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> z
+[06Dec2026 00:32:51.416] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> z
+[06Dec2026 00:32:51.592] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> z
+[06Dec2026 00:32:51.769] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> z
+[06Dec2026 00:32:51.949] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> z
+[06Dec2026 00:33:13.417] [Worker-Main-3/INFO] [citadel/]: vanilla surface rule behavior unchanged
+[06Dec2026 00:33:13.518] [Worker-Main-3/INFO] [bettercaves/]: CREATING AND INIT'ING MASTER CONTROLLER...
+[06Dec2026 00:34:02.093] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@385cdf02[id=<null>,name=LouPower,properties={},legacy=false] (/127.107.188.208:47253) lost connection: Disconnected
+[06Dec2026 00:34:07.423] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: LouPower[/127.107.188.208:59175] logged in with entity id 2257 at (-4836.699999988079, 75.0, 2205.07400276013)
+[06Dec2026 00:34:07.451] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower joined the game
+[06Dec2026 00:34:07.457] [Server thread/INFO] [Jade/]: Syncing config to LouPower (cf6a6f9a-b8d4-33c8-a6df-73215e30a4b8)
+[06Dec2026 00:34:09.933] [Server thread/INFO] [journeymap/]: JourneyMap client version for LouPower: 6.0.8 (server version: 6.0.8)
+[06Dec2026 00:34:09.937] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Freesii moved too quickly! -2.1209192855221772,0.7046240327682511,-9.773081375410527
+[06Dec2026 00:34:09.939] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2459ms or 49 ticks behind
+[06Dec2026 00:34:14.205] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: LouPower lost connection: Disconnected
+[06Dec2026 00:34:14.205] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower left the game
+[06Dec2026 00:35:23.842] [Netty Epoll Server IO #6/ERROR] [net.minecraftforge.network.NetworkRegistry/NETREGISTRY]: Channels [watut:main,sophisticatedbackpacks:channel,playerrevive:main,cosmeticarmorreworked:main,creativecore:main,disenchanting_table:disenchanting_table,caelus:main,journeywaystones:main,citadel:main_channel,walljump:network,curios:main,sophisticatedcore:channel,waystones:network] rejected vanilla connections
+[06Dec2026 00:35:23.843] [Netty Epoll Server IO #6/INFO] [net.minecraftforge.server.ServerLifecycleHooks/SERVERHOOKS]: [/127.43.136.195:47003] Disconnecting VANILLA connection attempt: This server has mods that require Forge to be installed on the client. Contact your server admin for more details.
+[06Dec2026 00:35:25.044] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Freesii moved wrongly!
+[06Dec2026 00:36:55.195] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@68c70b35[id=<null>,name=LouPower,properties={},legacy=false] (/127.107.188.208:60171) lost connection: Disconnected
+[06Dec2026 00:39:19.440] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@1b07b5ea[id=<null>,name=LouPower,properties={},legacy=false] (/127.107.188.208:54119) lost connection: Disconnected
+[06Dec2026 00:39:39.396] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: LouPower[/127.107.188.208:48477] logged in with entity id 5747 at (-4836.699999988079, 75.0, 2205.07400276013)
+[06Dec2026 00:39:39.411] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower joined the game
+[06Dec2026 00:39:39.417] [Server thread/INFO] [Jade/]: Syncing config to LouPower (cf6a6f9a-b8d4-33c8-a6df-73215e30a4b8)
+[06Dec2026 00:39:40.207] [Server thread/INFO] [journeymap/]: JourneyMap client version for LouPower: 6.0.8 (server version: 6.0.8)
+[06Dec2026 00:39:46.099] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: LouPower lost connection: Disconnected
+[06Dec2026 00:39:46.099] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower left the game
+[06Dec2026 00:40:23.192] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Freesii is bleeding. Freesii was doomed to fall by Vipeerx
+[06Dec2026 00:43:04.777] [Netty Epoll Server IO #1/ERROR] [net.minecraftforge.network.NetworkRegistry/NETREGISTRY]: Channels [journeywaystones:main] rejected their client side version number
+[06Dec2026 00:43:04.778] [Netty Epoll Server IO #1/ERROR] [net.minecraftforge.network.HandshakeHandler/FMLHANDSHAKE]: Terminating connection with client, mismatched mod list
+[06Dec2026 00:43:04.789] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@29cf98f4[id=<null>,name=Jasike,properties={},legacy=false] (/127.211.93.247:43485) lost connection: Connection closed - mismatched mod channel list
+[06Dec2026 00:43:53.808] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: LouPower[/127.107.188.208:35775] logged in with entity id 6762 at (-4836.699999988079, 75.0, 2205.07400276013)
+[06Dec2026 00:43:53.826] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower joined the game
+[06Dec2026 00:43:53.832] [Server thread/INFO] [Jade/]: Syncing config to LouPower (cf6a6f9a-b8d4-33c8-a6df-73215e30a4b8)
+[06Dec2026 00:43:54.659] [Server thread/INFO] [journeymap/]: JourneyMap client version for LouPower: 6.0.8 (server version: 6.0.8)
+[06Dec2026 00:44:07.491] [Netty Epoll Server IO #6/ERROR] [net.minecraftforge.network.NetworkRegistry/NETREGISTRY]: Channels [journeywaystones:main,waystones:network] rejected their client side version number
+[06Dec2026 00:44:07.492] [Netty Epoll Server IO #6/ERROR] [net.minecraftforge.network.HandshakeHandler/FMLHANDSHAKE]: Terminating connection with client, mismatched mod list
+[06Dec2026 00:44:07.507] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@4a4b1931[id=<null>,name=Jasike,properties={},legacy=false] (/127.211.93.247:57979) lost connection: Connection closed - mismatched mod channel list
+[06Dec2026 00:44:54.058] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2127ms or 42 ticks behind
+[06Dec2026 00:44:54.648] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Jasike[/127.211.93.247:56003] logged in with entity id 7361 at (-1498.161297472987, 74.0, -1433.300000011921)
+[06Dec2026 00:44:54.651] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike joined the game
+[06Dec2026 00:44:54.699] [Server thread/INFO] [Jade/]: Syncing config to Jasike (09ba44e6-0f0b-33ea-893d-a4fe44d541c7)
+[06Dec2026 00:44:55.984] [Server thread/INFO] [journeymap/]: JourneyMap client version for Jasike: 6.0.8 (server version: 6.0.8)
+[06Dec2026 00:45:00.729] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Jasike lost connection: Disconnected
+[06Dec2026 00:45:00.729] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike left the game
+[06Dec2026 00:45:12.077] [Server thread/INFO] [journeymap/]: LouPower teleported to -4741.0 69.0 2247.0 minecraft:overworld
+[06Dec2026 00:47:28.757] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@15c20da2[id=<null>,name=Jasike,properties={},legacy=false] (/127.211.93.247:41425) lost connection: Disconnected
+[06Dec2026 00:47:49.657] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@1fbbd47e[id=<null>,name=Jasike,properties={},legacy=false] (/127.211.93.247:40307) lost connection: Disconnected
+[06Dec2026 00:50:14.556] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-4775, y=70, z=2263} BlockPos{x=-4776, y=69, z=2263}
+[06Dec2026 00:51:12.906] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.25514716798215886
+[06Dec2026 00:51:12.954] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.6949774634917958
+[06Dec2026 00:51:13.007] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 1.1351231215630833
+[06Dec2026 00:51:13.057] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 1.5844820330511344
+[06Dec2026 00:51:13.105] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 1.87496602885189
+[06Dec2026 00:51:16.588] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Jasike[/127.211.93.247:59987] logged in with entity id 10200 at (-1498.161297472987, 74.0, -1433.300000011921)
+[06Dec2026 00:51:16.593] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike joined the game
+[06Dec2026 00:51:16.708] [Server thread/INFO] [Jade/]: Syncing config to Jasike (09ba44e6-0f0b-33ea-893d-a4fe44d541c7)
+[06Dec2026 00:51:17.921] [Server thread/INFO] [journeymap/]: JourneyMap client version for Jasike: 6.0.8 (server version: 6.0.8)
+[06Dec2026 00:54:32.642] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.32966148263449213
+[06Dec2026 00:54:32.680] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.8449417221363547
+[06Dec2026 00:54:32.711] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.3602219667832287
+[06Dec2026 00:54:32.809] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.39078246305643916
+[06Dec2026 00:54:33.085] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.39078246467761346
+[06Dec2026 00:54:33.126] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.9060627152066445
+[06Dec2026 00:54:33.158] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 1.4213429657538654
+[06Dec2026 00:54:33.274] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 1.9366232163110908
+[06Dec2026 00:54:33.275] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.6532233748439467
+[06Dec2026 00:54:52.606] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Jasike lost connection: Disconnected
+[06Dec2026 00:54:52.607] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike left the game
+[06Dec2026 00:55:33.779] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> esoo los wetas
+[06Dec2026 00:55:51.297] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Vipeerx lost connection: Disconnected
+[06Dec2026 00:55:51.297] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Vipeerx left the game
+[06Dec2026 00:57:10.361] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.25745482597540104
+[06Dec2026 00:57:10.411] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.6717819762479849
+[06Dec2026 00:57:10.479] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 1.1700483795557375
+[06Dec2026 00:57:10.505] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 1.4643176182044044
+[06Dec2026 00:57:10.559] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 1.7544037533934898
+[06Dec2026 00:58:07.897] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: LouPower lost connection: Disconnected
+[06Dec2026 00:58:07.898] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower left the game
+[06Dec2026 00:58:25.594] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Jasike[/127.211.93.247:54729] logged in with entity id 16337 at (-1477.0027894038096, 80.0, -1401.9636279261651)
+[06Dec2026 00:58:25.598] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike joined the game
+[06Dec2026 00:58:25.642] [Server thread/INFO] [Jade/]: Syncing config to Jasike (09ba44e6-0f0b-33ea-893d-a4fe44d541c7)
+[06Dec2026 00:58:26.866] [Server thread/INFO] [journeymap/]: JourneyMap client version for Jasike: 6.0.8 (server version: 6.0.8)
+[06Dec2026 00:58:32.791] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Jasike lost connection: Disconnected
+[06Dec2026 00:58:32.791] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike left the game
+[06Dec2026 00:59:46.539] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Jasike[/127.211.93.247:44137] logged in with entity id 16574 at (-1477.0027894038096, 80.0, -1401.9636279261651)
+[06Dec2026 00:59:46.542] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike joined the game
+[06Dec2026 00:59:46.574] [Server thread/INFO] [Jade/]: Syncing config to Jasike (09ba44e6-0f0b-33ea-893d-a4fe44d541c7)
+[06Dec2026 00:59:47.828] [Server thread/INFO] [journeymap/]: JourneyMap client version for Jasike: 6.0.8 (server version: 6.0.8)
+[06Dec2026 00:59:53.038] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Jasike lost connection: Disconnected
+[06Dec2026 00:59:53.038] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike left the game
+[06Dec2026 01:01:48.282] [Netty Epoll Server IO #6/ERROR] [net.minecraftforge.network.NetworkRegistry/NETREGISTRY]: Channels [journeywaystones:main] rejected their client side version number
+[06Dec2026 01:01:48.283] [Netty Epoll Server IO #6/ERROR] [net.minecraftforge.network.HandshakeHandler/FMLHANDSHAKE]: Terminating connection with client, mismatched mod list
+[06Dec2026 01:01:48.287] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@6c2a5c94[id=<null>,name=NOCTULO420,properties={},legacy=false] (/127.34.173.250:33131) lost connection: Connection closed - mismatched mod channel list
+[06Dec2026 01:02:50.676] [Netty Epoll Server IO #0/ERROR] [net.minecraftforge.network.NetworkRegistry/NETREGISTRY]: Channels [journeywaystones:main] rejected their client side version number
+[06Dec2026 01:02:50.677] [Netty Epoll Server IO #0/ERROR] [net.minecraftforge.network.HandshakeHandler/FMLHANDSHAKE]: Terminating connection with client, mismatched mod list
+[06Dec2026 01:02:50.688] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@14777a51[id=<null>,name=NOCTULO420,properties={},legacy=false] (/127.34.173.250:42753) lost connection: Connection closed - mismatched mod channel list
+[06Dec2026 01:03:04.889] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Jasike[/127.211.93.247:53607] logged in with entity id 16963 at (-1477.0027894038096, 80.0, -1401.9636279261651)
+[06Dec2026 01:03:04.893] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike joined the game
+[06Dec2026 01:03:04.925] [Server thread/INFO] [Jade/]: Syncing config to Jasike (09ba44e6-0f0b-33ea-893d-a4fe44d541c7)
+[06Dec2026 01:03:05.450] [Server thread/INFO] [journeymap/]: JourneyMap client version for Jasike: 6.0.8 (server version: 6.0.8)
+[06Dec2026 01:04:23.392] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: NOCTULO420[/127.34.173.250:60581] logged in with entity id 17331 at (-1504.5, 73.0, -1430.5)
+[06Dec2026 01:04:23.396] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 joined the game
+[06Dec2026 01:04:23.443] [Server thread/INFO] [Jade/]: Syncing config to NOCTULO420 (84de2603-dd32-3d5a-a998-04d360d05b3b)
+[06Dec2026 01:04:25.228] [Server thread/INFO] [journeymap/]: JourneyMap client version for NOCTULO420: 6.0.8 (server version: 6.0.8)
+[06Dec2026 01:04:42.492] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: NOCTULO420 lost connection: Disconnected
+[06Dec2026 01:04:42.492] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 left the game
+[06Dec2026 01:06:17.287] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Jasike lost connection: Disconnected
+[06Dec2026 01:06:17.287] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike left the game
+[06Dec2026 01:30:03.179] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-2225, y=65, z=1536} BlockPos{x=-2227, y=63, z=1537}
+[06Dec2026 02:26:49.049] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Freesii has made the advancement [Voluntary Exile]
+[06Dec2026 02:43:08.869] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: LouPower[/127.107.188.208:44063] logged in with entity id 29583 at (-4603.58391678944, 120.8500000178814, 2801.5959548545434)
+[06Dec2026 02:43:08.884] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower joined the game
+[06Dec2026 02:43:10.023] [Server thread/INFO] [Jade/]: Syncing config to LouPower (cf6a6f9a-b8d4-33c8-a6df-73215e30a4b8)
+[06Dec2026 02:43:10.029] [Server thread/INFO] [journeymap/]: JourneyMap client version for LouPower: 6.0.8 (server version: 6.0.8)
+[06Dec2026 02:47:16.555] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of LouPower) moved wrongly! 2.8289072994662092
+[06Dec2026 02:47:16.578] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of LouPower) moved wrongly! 2.790598380024221
+[06Dec2026 02:47:16.651] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of LouPower) moved wrongly! 2.7701000410283996
+[06Dec2026 02:47:16.697] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Horse (vehicle of LouPower) moved wrongly! 2.759131788524428
+[06Dec2026 02:49:06.443] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Freesii moved too quickly! 82.17283298254506,62.5,503.8741130171345
+[06Dec2026 02:53:19.043] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: LouPower moved wrongly!
+[06Dec2026 02:53:26.944] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> zzzz
+[06Dec2026 02:54:10.824] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> zzzzzzzzzzz}
+[06Dec2026 02:54:12.349] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> zzz
+[06Dec2026 02:54:14.897] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> xxx
+[06Dec2026 03:08:42.196] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-2219, y=105, z=2064} BlockPos{x=-2220, y=103, z=2064}
+[06Dec2026 03:09:22.049] [Worker-Main-68/INFO] [citadel/]: vanilla surface rule behavior unchanged
+[06Dec2026 03:09:23.191] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower has made the advancement [We Need to Go Deeper]
+[06Dec2026 03:09:24.701] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2771ms or 55 ticks behind
+[06Dec2026 03:18:01.967] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2736ms or 54 ticks behind
+[06Dec2026 03:18:58.499] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower has made the advancement [Those Were the Days]
+[06Dec2026 03:22:03.446] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower has made the advancement [War Pigs]
+[06Dec2026 03:24:50.246] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower has made the advancement [Oh Shiny]
+[06Dec2026 03:25:06.615] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> brb
+[06Dec2026 03:25:12.297] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> wof
+[06Dec2026 03:30:26.446] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: LouPower moved too quickly! -2109.1381305441323,72.5,1991.0777087061622
+[06Dec2026 03:33:46.752] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Jasike[/127.211.93.247:58691] logged in with entity id 49840 at (-1299.086143597194, 72.0, -1435.3163606328187)
+[06Dec2026 03:33:46.755] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike joined the game
+[06Dec2026 03:33:46.774] [Server thread/INFO] [Jade/]: Syncing config to Jasike (09ba44e6-0f0b-33ea-893d-a4fe44d541c7)
+[06Dec2026 03:33:47.570] [Server thread/INFO] [journeymap/]: JourneyMap client version for Jasike: 6.0.8 (server version: 6.0.8)
+[06Dec2026 03:34:53.317] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike has made the advancement [Stone Age]
+[06Dec2026 03:35:01.302] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike has made the advancement [Getting an Upgrade]
+[06Dec2026 03:37:50.004] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike has made the advancement [Sweet Dreams]
+[06Dec2026 03:38:29.105] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike has made the advancement [Monster Hunter]
+[06Dec2026 03:42:06.156] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower is bleeding. LouPower tried to swim in lava
+[06Dec2026 03:42:41.162] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower tried to swim in lava
+[06Dec2026 03:42:41.164] [Server thread/INFO] [gravestone/]: The death ID of player LouPower is dfcd716c-8a8c-4e1e-bd59-c492c3d25fd2
+[06Dec2026 03:43:13.157] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower is bleeding. LouPower fell from a high place
+[06Dec2026 03:43:48.153] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower fell from a high place
+[06Dec2026 03:43:48.153] [Server thread/INFO] [gravestone/]: The death ID of player LouPower is 63fa2e70-9468-4b3f-829a-6810224be0f0
+[06Dec2026 03:44:08.556] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower is bleeding. LouPower fell from a high place
+[06Dec2026 03:44:43.551] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower fell from a high place
+[06Dec2026 03:44:43.552] [Server thread/INFO] [gravestone/]: The death ID of player LouPower is 7757464e-59b5-45f9-bf48-4ebbc2142f2c
+[06Dec2026 03:47:44.456] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower is bleeding. LouPower was slain by Jasike
+[06Dec2026 03:47:53.958] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower was slain by Jasike
+[06Dec2026 03:47:53.959] [Server thread/INFO] [gravestone/]: The death ID of player LouPower is 06f9451c-566f-44b1-a14a-59e59c9353aa
+[06Dec2026 03:53:28.877] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Jasike moved too quickly! -787.5654057220888,35.5,3378.1308586233386
+[06Dec2026 03:53:29.173] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: LouPower moved too quickly! -787.1047739212192,35.5,3380.6659664091676
+[06Dec2026 03:55:51.961] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: NOCTULO420[/127.34.173.250:60965] logged in with entity id 62240 at (-1502.755729344502, 77.0, -1420.3238053466994)
+[06Dec2026 03:55:51.964] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 joined the game
+[06Dec2026 03:55:52.010] [Server thread/INFO] [Jade/]: Syncing config to NOCTULO420 (84de2603-dd32-3d5a-a998-04d360d05b3b)
+[06Dec2026 03:55:53.812] [Server thread/INFO] [journeymap/]: JourneyMap client version for NOCTULO420: 6.0.8 (server version: 6.0.8)
+[06Dec2026 03:59:35.128] [Server thread/WARN] [net.minecraft.server.level.ServerPlayerGameMode/]: Mismatch in destroy block pos: BlockPos{x=-2294, y=67, z=1529} BlockPos{x=-2294, y=65, z=1529}
+[06Dec2026 04:05:35.649] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 has made the advancement [Stone Age]
+[06Dec2026 04:05:48.423] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 has made the advancement [Getting an Upgrade]
+[06Dec2026 04:07:53.285] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Vipeerx[/127.73.35.0:47173] logged in with entity id 70570 at (-1445.5675500659588, 91.0, -1229.1325044332916)
+[06Dec2026 04:07:53.290] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Vipeerx joined the game
+[06Dec2026 04:07:53.323] [Server thread/INFO] [Jade/]: Syncing config to Vipeerx (2e61083d-9751-3aa2-bca3-4b24e957080f)
+[06Dec2026 04:07:54.696] [Server thread/INFO] [journeymap/]: JourneyMap client version for Vipeerx: 6.0.8 (server version: 6.0.8)
+[06Dec2026 04:09:30.326] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 has made the advancement [Sweet Dreams]
+[06Dec2026 04:09:36.929] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> z
+[06Dec2026 04:09:37.076] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> z
+[06Dec2026 04:09:37.215] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> z
+[06Dec2026 04:09:37.364] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> z
+[06Dec2026 04:09:37.460] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> z
+[06Dec2026 04:09:37.578] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> z
+[06Dec2026 04:09:37.677] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> z
+[06Dec2026 04:09:58.969] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> zzzzzz
+[06Dec2026 04:10:59.363] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> zzzzzzzzzzzz
+[06Dec2026 04:11:38.428] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 has made the advancement [Monster Hunter]
+[06Dec2026 04:18:44.815] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.2678256106967183
+[06Dec2026 04:18:44.864] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.7840372259690866
+[06Dec2026 04:18:44.920] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.30729462893668824
+[06Dec2026 04:18:44.970] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.8399545984622822
+[06Dec2026 04:18:45.013] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 1.4119837166449987
+[06Dec2026 04:20:21.766] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Jasike lost connection: Disconnected
+[06Dec2026 04:20:21.767] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike left the game
+[06Dec2026 04:20:21.823] [Server thread/WARN] [net.minecraft.network.Connection/]: handleDisconnection() called twice
+[06Dec2026 04:20:27.829] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Jasike[/127.211.93.247:57297] logged in with entity id 89665 at (-2187.1960585524234, 66.0, 1456.2237609977058)
+[06Dec2026 04:20:27.832] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike joined the game
+[06Dec2026 04:20:27.875] [Server thread/INFO] [Jade/]: Syncing config to Jasike (09ba44e6-0f0b-33ea-893d-a4fe44d541c7)
+[06Dec2026 04:20:28.341] [Server thread/INFO] [journeymap/]: JourneyMap client version for Jasike: 6.0.8 (server version: 6.0.8)
+[06Dec2026 04:20:33.967] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: LouPower lost connection: Timed out
+[06Dec2026 04:20:33.967] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower left the game
+[06Dec2026 04:20:36.324] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: LouPower[/127.107.188.208:35497] logged in with entity id 89970 at (-1785.8265505536122, 120.8500000178814, 2393.316582513015)
+[06Dec2026 04:20:36.333] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower joined the game
+[06Dec2026 04:20:37.089] [Server thread/INFO] [Jade/]: Syncing config to LouPower (cf6a6f9a-b8d4-33c8-a6df-73215e30a4b8)
+[06Dec2026 04:20:37.105] [Server thread/INFO] [journeymap/]: JourneyMap client version for LouPower: 6.0.8 (server version: 6.0.8)
+[06Dec2026 04:20:57.912] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Jasike lost connection: Timed out
+[06Dec2026 04:20:57.912] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike left the game
+[06Dec2026 04:21:06.459] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: LouPower lost connection: Timed out
+[06Dec2026 04:21:06.459] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower left the game
+[06Dec2026 04:21:28.110] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: LouPower[/127.107.188.208:45405] logged in with entity id 91330 at (-1785.8265505536122, 120.8500000178814, 2393.316582513015)
+[06Dec2026 04:21:28.121] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower joined the game
+[06Dec2026 04:21:28.975] [Server thread/INFO] [Jade/]: Syncing config to LouPower (cf6a6f9a-b8d4-33c8-a6df-73215e30a4b8)
+[06Dec2026 04:21:28.984] [Server thread/INFO] [journeymap/]: JourneyMap client version for LouPower: 6.0.8 (server version: 6.0.8)
+[06Dec2026 04:21:49.630] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@7dbd0f16[id=<null>,name=Jasike,properties={},legacy=false] (/127.211.93.247:42359) lost connection: Disconnected
+[06Dec2026 04:22:20.553] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@40a0e4fa[id=<null>,name=Jasike,properties={},legacy=false] (/127.211.93.247:50061) lost connection: Disconnected
+[06Dec2026 04:23:09.557] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Jasike[/127.211.93.247:50475] logged in with entity id 93912 at (-2156.003109140143, 65.0, 1449.4051663026792)
+[06Dec2026 04:23:09.561] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike joined the game
+[06Dec2026 04:23:09.597] [Server thread/INFO] [Jade/]: Syncing config to Jasike (09ba44e6-0f0b-33ea-893d-a4fe44d541c7)
+[06Dec2026 04:23:10.057] [Server thread/INFO] [journeymap/]: JourneyMap client version for Jasike: 6.0.8 (server version: 6.0.8)
+[06Dec2026 04:23:52.019] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.325139110972259
+[06Dec2026 04:23:52.079] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 0.7917689001153576
+[06Dec2026 04:23:52.119] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 1.2789641112897243
+[06Dec2026 04:23:52.177] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 1.7912531112504917
+[06Dec2026 04:23:52.221] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: The Forgotten (vehicle of LouPower) moved wrongly! 2.2440443305479634
+[06Dec2026 04:24:21.278] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: LouPower moved too quickly! -440.34128016086424,17.6499999821186,123.63331433395342
+[06Dec2026 04:25:00.736] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike has made the advancement [Acquire Hardware]
+[06Dec2026 04:25:07.947] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike has made the advancement [Isn't It Iron Pick]
+[06Dec2026 04:25:52.158] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2027ms or 40 ticks behind
+[06Dec2026 04:27:46.194] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2014ms or 40 ticks behind
+[06Dec2026 04:28:28.939] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2008ms or 40 ticks behind
+[06Dec2026 04:28:47.154] [Server thread/INFO] [net.minecraft.world.entity.npc.Villager/]: Villager Villager['Unemployed'/4, l='ServerLevel[world]', x=-1404.64, y=90.00, z=-1317.22] died, message: 'Unemployed suffocated in a wall'
+[06Dec2026 04:28:47.741] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 3810ms or 76 ticks behind
+[06Dec2026 04:30:19.513] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> zzzzzzzzz
+[06Dec2026 04:30:20.721] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> zzzzzzzzzzz
+[06Dec2026 04:34:28.459] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower has made the advancement [Hidden in the Depths]
+[06Dec2026 04:35:43.464] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> [x:168, y:95, z:-4195, dim:minecraft:overworld]
+[06Dec2026 04:36:41.767] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike has made the advancement [Suit Up]
+[06Dec2026 04:42:38.832] [Netty Epoll Server IO #2/ERROR] [net.minecraftforge.network.NetworkRegistry/NETREGISTRY]: Channels [journeywaystones:main] rejected their client side version number
+[06Dec2026 04:42:38.832] [Netty Epoll Server IO #2/ERROR] [net.minecraftforge.network.HandshakeHandler/FMLHANDSHAKE]: Terminating connection with client, mismatched mod list
+[06Dec2026 04:42:38.860] [Server thread/INFO] [net.minecraft.server.network.ServerLoginPacketListenerImpl/]: com.mojang.authlib.GameProfile@18257fdc[id=<null>,name=MysticDhadler,properties={},legacy=false] (/127.190.89.41:60199) lost connection: Connection closed - mismatched mod channel list
+[06Dec2026 04:44:22.761] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Vipeerx moved too quickly! -9.70897585023613,0.24601379826124514,-3.0094606982038385
+[06Dec2026 04:44:22.775] [Server thread/WARN] [net.minecraft.server.MinecraftServer/]: Can't keep up! Is the server overloaded? Running 2395ms or 47 ticks behind
+[06Dec2026 04:44:59.086] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: MysticDhadler[/127.190.89.41:51373] logged in with entity id 121404 at (-1956.6962213258932, 63.0, 262.8475474293376)
+[06Dec2026 04:44:59.090] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: MysticDhadler joined the game
+[06Dec2026 04:44:59.096] [Server thread/INFO] [Jade/]: Syncing config to MysticDhadler (e9416e8a-a8ec-367c-83d8-5d3905b4beaf)
+[06Dec2026 04:45:00.391] [Server thread/INFO] [journeymap/]: JourneyMap client version for MysticDhadler: 6.0.8 (server version: 6.0.8)
+[06Dec2026 04:45:22.557] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 has made the advancement [Sneak 100]
+[06Dec2026 04:50:03.642] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: MysticDhadler has made the advancement [Best Friends Forever]
+[06Dec2026 04:50:46.263] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 has made the advancement [Suit Up]
+[06Dec2026 04:52:55.711] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: MysticDhadler has made the advancement [Sweet Dreams]
+[06Dec2026 04:53:16.808] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 has made the advancement [Cover Me with Diamonds]
+[06Dec2026 04:53:26.774] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> zz
+[06Dec2026 04:53:51.869] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> pipipipippi
+[06Dec2026 04:53:54.961] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> mmiimimimimimimimi
+[06Dec2026 04:54:02.860] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> 1 oveja
+[06Dec2026 04:54:05.517] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> 2 ovejas
+[06Dec2026 04:54:07.921] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> 3 ovejas
+[06Dec2026 04:54:12.466] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> 4 ovejas
+[06Dec2026 04:54:17.472] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> 5 ovejas
+[06Dec2026 04:54:22.896] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> 6 ovajes
+[06Dec2026 04:54:24.971] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> 1 cabra
+[06Dec2026 04:54:28.389] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> 2 leones
+[06Dec2026 04:54:30.776] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> 5 perros
+[06Dec2026 04:54:34.468] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <MysticDhadler> 19 gatos
+[06Dec2026 04:55:39.817] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> ZZZZZZZZ
+[06Dec2026 04:55:41.076] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> ZZZZZZZZZ
+[06Dec2026 04:55:42.178] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> ZZZZZZZZZ
+[06Dec2026 04:55:43.217] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <Freesii> ZZZZZZZZ
+[06Dec2026 04:56:07.614] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 04:56:07.763] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 04:56:07.873] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 04:56:08.119] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 04:56:08.370] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 04:56:08.427] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 04:56:08.576] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 04:56:08.780] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 04:56:08.873] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 04:56:11.623] [Server thread/WARN] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: LouPower moved wrongly!
+[06Dec2026 04:56:14.824] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> +
+[06Dec2026 04:56:15.621] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> +
+[06Dec2026 04:56:15.765] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> +
+[06Dec2026 04:56:15.877] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> +
+[06Dec2026 04:56:16.018] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> +
+[06Dec2026 04:56:16.128] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> +
+[06Dec2026 04:56:16.269] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> +
+[06Dec2026 04:56:27.020] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> xxx
+[06Dec2026 04:59:02.787] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: MysticDhadler lost connection: Disconnected
+[06Dec2026 04:59:02.787] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: MysticDhadler left the game
+[06Dec2026 04:59:11.791] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Jasike lost connection: Disconnected
+[06Dec2026 04:59:11.791] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Jasike left the game
+[06Dec2026 04:59:15.070] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Freesii lost connection: Disconnected
+[06Dec2026 04:59:15.070] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Freesii left the game
+[06Dec2026 05:03:03.957] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 is bleeding. NOCTULO420 was doomed to fall by Warden
+[06Dec2026 05:07:11.997] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Vipeerx lost connection: Disconnected
+[06Dec2026 05:07:12.003] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Vipeerx left the game
+[06Dec2026 05:07:25.944] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> z
+[06Dec2026 05:07:26.060] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> z
+[06Dec2026 05:07:26.458] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> z
+[06Dec2026 05:07:26.577] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> z
+[06Dec2026 05:07:29.355] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 05:07:29.725] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 05:07:29.894] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> 1
+[06Dec2026 05:07:31.570] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> {
+[06Dec2026 05:07:31.848] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> {
+[06Dec2026 05:07:32.453] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> ´p
+[06Dec2026 05:07:34.945] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> ++
+[06Dec2026 05:07:35.068] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> +
+[06Dec2026 05:07:35.175] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> +
+[06Dec2026 05:07:35.275] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <NOCTULO420> +
+[06Dec2026 05:07:42.203] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> zz
+[06Dec2026 05:07:42.750] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> zz
+[06Dec2026 05:07:42.945] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> z
+[06Dec2026 05:07:43.104] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> z
+[06Dec2026 05:07:43.248] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> z
+[06Dec2026 05:07:43.365] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> z
+[06Dec2026 05:07:43.713] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> z
+[06Dec2026 05:07:44.157] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> z
+[06Dec2026 05:07:46.644] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: [Not Secure] <LouPower> z
+[06Dec2026 05:14:22.706] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 has made the advancement [Acquire Hardware]
+[06Dec2026 05:14:28.511] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 has made the advancement [Isn't It Iron Pick]
+[06Dec2026 05:22:30.347] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: NOCTULO420 lost connection: Disconnected
+[06Dec2026 05:22:30.347] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: NOCTULO420 left the game
+[06Dec2026 05:35:29.135] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: LouPower lost connection: Disconnected
+[06Dec2026 05:35:29.136] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: LouPower left the game

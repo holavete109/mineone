@@ -1,0 +1,30 @@
+
+[map_teleport]
+	#Require the player to carry a Waystones Warp Stone to teleport from a JourneyMap marker.
+	#The Warp Stone may be anywhere in the player's main inventory or offhand.
+	requireWarpstone = false
+	#Ignore Waystones cooldowns for JourneyMap teleports.
+	#This bypasses the Warp Stone and inventory-button cooldowns, but keeps XP costs, unlock checks, dimensional warp rules, and teleport events.
+	ignoreAllCooldowns = false
+
+[cool_travel]
+	#Play a cinematic spectator flight before completing map teleports.
+	coolTravel = false
+	#Only play cool travel when both the starting point and the destination are in the Overworld.
+	#Trips involving any other dimension teleport instantly instead.
+	coolTravelOverworldOnly = false
+	#Direction the player is turned to before the ascent and kept facing during cool travel.
+	#NONE keeps the direction the player was already looking.
+	#The original direction is always restored when the trip ends.
+	#Allowed Values: NONE, NORTH, EAST, SOUTH, WEST
+	coolTravelFacing = "NORTH"
+	#Duration in seconds of the upward part of cool travel.
+	#Range: 1 ~ 120
+	coolTravelAscentSeconds = 1
+	#Duration in seconds of the horizontal movement at height 400.
+	#Range: 1 ~ 120
+	coolTravelMoveSeconds = 1
+	#Duration in seconds of the descent to the Waystone destination.
+	#Range: 1 ~ 120
+	coolTravelDescentSeconds = 1
+
